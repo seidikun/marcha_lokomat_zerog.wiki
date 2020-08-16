@@ -1,1 +1,3 @@
 O aparelho [Lokomat](https://www.hocoma.com/us/solutions/lokomat/) é um sistema de treinamento em marcha humana assistida desenvolvido pela empresa Hocoma, composto por esteira e exoesqueleto acoplado ao corpo do/da paciente que auxilia com funções básicas da marcha.
+
+No projeto deste repositório, foram inclusos os protocolos e programa principal da Lokomat em uso para exercício de marcha assistida de pacientes com lesão medular.
