@@ -1,0 +1,1 @@
+[ZeroG](https://www.aretechllc.com/products/zerog-gait-and-balance/) é um aparelho desenvolvido pela empresa Aretech, que fornece suporte de peso dinâmico em exercício de marcha. O sistema é composto por um aparelho móvel guiado por um trilho, possibilitando movimentação do paciente sobre todo o percurso delineado pela montagem do trilho.
